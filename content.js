@@ -1,5 +1,5 @@
 window.CONTENT = {
-  application: 'https://t.me/AlenaTugutova', payment: 'https://t.me/AlenaTugutova',
+  application: 'https://t.me/alenatugutovabot', payment: 'https://t.me/alenatugutovabot',
   start: '4 января 2027', webinars: '4 и 10 января 2027 в 12:00 по московскому времени',
   logo: 'assets/logo.jpg', portrait: 'assets/alena.jpg',
   days: [
